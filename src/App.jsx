@@ -4,6 +4,10 @@
 import { useState } from 'react';
 import './App.css';
 
+// Add these lines to test Claude's review
+console.log('Testing Claude review');  // Claude should catch this
+const unusedVariable = 'test';  // Claude should catch this too
+
 function App() {
   const [todos, setTodos] = useState([
     { id: 1, text: 'Setup Claude GitHub Action', completed: false },
@@ -86,7 +90,8 @@ function App() {
         </div>
       </div>
     </div>
+    
   );
 }
 
-export default App;
+export default App; 
